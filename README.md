@@ -1,6 +1,6 @@
 # Agent Skills
 
-A collection of AI agent skills for managing self-hosted media automation software and frontend development.
+A collection of AI agent skills hosted on GitHub and installable via the [skills CLI](https://skills.sh).
 
 [![skills.sh](https://skills.sh/b/FJLessing/agent-skills)](https://skills.sh/FJLessing/agent-skills)
 
@@ -24,7 +24,7 @@ Expert skill for administering and managing Sonarr installations on bare-metal L
 
 #### fj-vue
 
-Personal conventions and patterns for building Vue 3 + TypeScript frontend applications. Covers project structure, Pinia stores, ApiService, auth, routing, forms, and Tailwind styling.
+Personal conventions and patterns for building Vue 3 + TypeScript frontend applications. Covers project structure, Pinia stores, ApiService, auth, routing, forms, and scoped CSS styling.
 
 #### fj-flutter
 
