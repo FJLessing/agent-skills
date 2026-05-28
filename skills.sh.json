@@ -1,0 +1,22 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Servarr",
+      "description": "Skills for managing Servarr applications (Radarr, Sonarr, Prowlarr) on bare-metal Linux.",
+      "skills": [
+        "prowlarr-pro",
+        "radarr-pro",
+        "sonarr-pro"
+      ]
+    },
+    {
+      "title": "Frontend & Mobile",
+      "description": "Personal conventions for Vue 3 + TypeScript and Flutter/Dart development.",
+      "skills": [
+        "fj-vue",
+        "fj-flutter"
+      ]
+    }
+  ]
+}
