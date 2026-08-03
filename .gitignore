@@ -24,3 +24,8 @@ evals/
 packaged-skills/
 *.skill
 *.log
+
+# fj-voice-profile: the measured voice profile must never land in this public repo.
+# It lives at ~/.agents/fj-voice-profile.md instead - this is a belt-and-braces guard
+# against an accidental copy into the working tree, not the primary safeguard.
+fj-voice-profile.md

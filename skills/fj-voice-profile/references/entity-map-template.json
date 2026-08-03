@@ -1,0 +1,24 @@
+{
+  "_comment": "Copy this into the SESSION SCRATCHPAD (never the repo) as entity_map.json and fill in real names before running scrub.py. Longest-alias-first, case-insensitive, word-boundary matching is applied automatically by scrub.py's build_entity_patterns() - you don't need to order entries by length yourself.",
+  "self": {
+    "placeholder": "[ME]",
+    "aliases": ["<Full Name>", "<First Name>", "<work email>", "<personal email>", "<Slack user ID>"]
+  },
+  "colleagues": {
+    "_comment": "One placeholder per person, every alias/spelling variant they might appear under (full name, first name only, nicknames seen in Slack/Asana).",
+    "[COLLEAGUE_1]": ["<Full Name>", "<First Name>"]
+  },
+  "employer": {
+    "[US]": ["<Company Name>", "<Trading Name>", "<company-domain.com>"]
+  },
+  "clients": {
+    "_comment": "Populate from Asana project names and Gmail recipient domains as they surface during gathering - this list grows across the build, it won't be complete on the first pass.",
+    "[CLIENT_A]": ["<Client Name>"]
+  },
+  "notes": [
+    "Extend this file as gatherers surface new client/project/colleague names - don't wait until gathering is finished to start filling it in.",
+    "Case-insensitive matching is deliberate: an earlier version matched short aliases case-sensitively to reduce false positives and it leaked a client name and a colleague's name in lowercase form straight into the corpus. Word boundaries prevent over-matching; letter case never did.",
+    "Short/common-word aliases (e.g. a client whose name is also an ordinary English word) risk over-redaction - check scrub_report.json's alias_hits counts afterward; a suspiciously high hit count on a short alias is worth a manual look, but over-redaction is a cosmetic problem, not a privacy one, so when in doubt leave the entry in.",
+    "Verification gate (mandatory, see references/anonymisation.md): after the profile is written, grep it for every alias in this file. Zero hits required before anything is considered done - except hits on the 'self' and 'employer' entries, which are expected in a document that is inherently about its own subject."
+  ]
+}

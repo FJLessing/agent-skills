@@ -17,6 +17,14 @@
         "fj-vue",
         "fj-flutter"
       ]
+    },
+    {
+      "title": "Writing & Voice",
+      "description": "Personal writing-voice profiling and application, designed to work alongside humanizer.",
+      "skills": [
+        "fj-voice",
+        "fj-voice-profile"
+      ]
     }
   ]
 }
